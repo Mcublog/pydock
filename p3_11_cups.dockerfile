@@ -8,6 +8,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     python3-venv \
     libcups2-dev \
     python3-dev \
+    gcc \
     git \
     python-is-python3 \
     binutils \
